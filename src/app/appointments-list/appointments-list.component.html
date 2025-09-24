@@ -1,0 +1,15 @@
+<h2>Create Appointments</h2>
+<div>
+<input [(ngModel)]="newAppointmentTitle" placeholder="Enter Appointment">
+<input [(ngModel)]="newAppointmentDate" type="datetime-local" placeholder="Enter Date" >
+<button (click)="addAppointment()">Add</button>
+</div>
+
+<ul>
+    <li *ngFor="let appointment of appointments; let i=index">
+        {{appointment.id}} {{appointment.title}} {{appointment.date}}
+
+<!-- <button (click)="updateAppointment(i)">Delete</button> -->
+        <button (click)="deleteAppointment(i)">Delete</button>
+    </li>
+</ul>
